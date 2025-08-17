@@ -1,0 +1,9 @@
+# Ignore environment files
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.DS_Store
+.vscode/
